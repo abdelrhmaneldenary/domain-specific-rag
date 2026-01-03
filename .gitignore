@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Data & Models (Too big for git)
+data/
+models/
+*.pt
+*.bin
+*.safetensors
+
+# IDE
+.vscode/
+.ipynb_checkpoints/
+
+*.json
+*.jsonl
+
+try.py
+
+./ejustlora
